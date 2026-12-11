@@ -7,7 +7,6 @@ Every project has its own folder with the sketch (`.ino`) and a README with part
 
 | Project | What it does | Board | Folder |
 |---|---|---|---|
-| Blink LED | The built-in "L" LED blinks | Arduino Uno | [blink-led](blink-led) |
 | Blinking Red LED | An external red LED blinks on pin 12 | Arduino Uno | [blinking-red-led](blinking-red-led) |
 
 ## How to use
