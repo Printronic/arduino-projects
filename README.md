@@ -10,6 +10,7 @@ Every project has its own folder with the sketch (`.ino`) and a README with part
 | Blinking Red LED | An external red LED blinks on pin 12 | Arduino Uno | [blinking-red-led](blinking-red-led) |
 | Alternating Red LEDs | Two red LEDs flash alternately like a railway crossing (pins 12 and 11) | Arduino Uno | [alternating-red-leds](alternating-red-leds) |
 | Traffic Light | Red, yellow and green LEDs cycle like a real traffic light (pins 12, 11 and 10) | Arduino Uno | [traffic-light](traffic-light) |
+| Running Light | A single light runs along a row of five red LEDs (pins 12 to 8) | Arduino Uno | [running-light](running-light) |
 
 ## How to use
 
