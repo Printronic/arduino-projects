@@ -8,6 +8,7 @@ Every project has its own folder with the sketch (`.ino`) and a README with part
 | Project | What it does | Board | Folder |
 |---|---|---|---|
 | Blinking Red LED | An external red LED blinks on pin 12 | Arduino Uno | [blinking-red-led](blinking-red-led) |
+| Alternating Red LEDs | Two red LEDs flash alternately like a railway crossing (pins 7 and 8) | Arduino Uno | [alternating-red-leds](alternating-red-leds) |
 
 ## How to use
 
