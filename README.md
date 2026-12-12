@@ -13,6 +13,7 @@ Every project has its own folder with the sketch (`.ino`) and a README with part
 | Running Light | A single light runs along a row of five red LEDs (pins 12 to 8) | Arduino Uno | [running-light](running-light) |
 | Scanner Light | A single light runs back and forth along a row of six red LEDs (pins 12 to 7) | Arduino Uno | [scanner-light](scanner-light) |
 | PWM Fading LED | A blue LED gets slowly brighter and darker again (pin 9, PWM) | Arduino Uno | [pwm-fading-led](pwm-fading-led) |
+| Breathing Wave | Three blue LEDs get brighter and darker in a wave, one after the other (pins 11, 10 and 9, PWM) | Arduino Uno | [breathing-wave](breathing-wave) |
 
 ## How to use
 
