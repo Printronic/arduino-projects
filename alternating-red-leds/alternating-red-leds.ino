@@ -1,11 +1,11 @@
 // Alternating Red LEDs
 // Two red LEDs flash alternately, like the warning lights at a railway crossing.
-// Wiring: pin 7 -> 330 ohm resistor -> LED 1 long leg (+)
-//         pin 8 -> 330 ohm resistor -> LED 2 long leg (+)
+// Wiring: pin 12 -> 220 ohm resistor -> LED 1 long leg (+)
+//         pin 11 -> 220 ohm resistor -> LED 2 long leg (+)
 //         both LED short legs (-) -> GND
 
-const int LEFT_LED = 7;
-const int RIGHT_LED = 8;
+const int LEFT_LED = 12;
+const int RIGHT_LED = 11;
 
 bool leftOn = true;  // remembers which LED is on
 

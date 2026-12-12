@@ -8,7 +8,7 @@ Two red LEDs on a breadboard that flash alternately, like a railway crossing, dr
 |---|---|
 | Arduino Uno | 1 |
 | Red LED | 2 |
-| 330 Ω resistor | 2 |
+| 220 Ω resistor | 2 |
 | Jumper wires | 3 |
 | Breadboard | 1 |
 | USB cable | 1 |
@@ -17,16 +17,16 @@ Two red LEDs on a breadboard that flash alternately, like a railway crossing, dr
 
 | From | To |
 |---|---|
-| Pin 7 | 330 Ω resistor 1 |
-| 330 Ω resistor 1 | LED 1 long leg (+) |
-| Pin 8 | 330 Ω resistor 2 |
-| 330 Ω resistor 2 | LED 2 long leg (+) |
+| Pin 12 | 220 Ω resistor 1 |
+| 220 Ω resistor 1 | LED 1 long leg (+) |
+| Pin 11 | 220 Ω resistor 2 |
+| 220 Ω resistor 2 | LED 2 long leg (+) |
 | LED 1 and LED 2 short legs (−) | GND (via the blue rail) |
 
 ```
-Pin 7 ──[ 330 Ω ]──▶|──┐
+Pin 12 ──[ 220 Ω ]──▶|──┐
                   LED 1 ├── GND
-Pin 8 ──[ 330 Ω ]──▶|──┘
+Pin 11 ──[ 220 Ω ]──▶|──┘
                   LED 2
 ```
 
