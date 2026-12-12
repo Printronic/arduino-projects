@@ -1,13 +1,13 @@
 # PWM Fading LED
 
-A red LED on a breadboard that slowly gets brighter and then slowly darker again, driven by an Arduino Uno.
+A blue LED on a breadboard that slowly gets brighter and then slowly darker again, driven by an Arduino Uno.
 
 ## Parts
 
 | Part | Amount |
 |---|---|
 | Arduino Uno | 1 |
-| Red LED | 1 |
+| Blue LED | 1 |
 | 220 Ω resistor | 1 |
 | Jumper wires | 2 |
 | Breadboard | 1 |

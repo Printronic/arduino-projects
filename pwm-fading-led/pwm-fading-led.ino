@@ -1,5 +1,5 @@
 // PWM Fading LED
-// A red LED on pin 9 gets slowly brighter and then slowly darker again.
+// A blue LED on pin 9 gets slowly brighter and then slowly darker again.
 // Wiring: pin 9 -> 220 ohm resistor -> LED long leg (+)
 //         LED short leg (-) -> GND
 
