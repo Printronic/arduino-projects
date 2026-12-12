@@ -11,6 +11,7 @@ Every project has its own folder with the sketch (`.ino`) and a README with part
 | Alternating Red LEDs | Two red LEDs flash alternately like a railway crossing (pins 12 and 11) | Arduino Uno | [alternating-red-leds](alternating-red-leds) |
 | Traffic Light | Red, yellow and green LEDs cycle like a real traffic light (pins 12, 11 and 10) | Arduino Uno | [traffic-light](traffic-light) |
 | Running Light | A single light runs along a row of five red LEDs (pins 12 to 8) | Arduino Uno | [running-light](running-light) |
+| Scanner Light | A single light runs back and forth along a row of six red LEDs (pins 12 to 7) | Arduino Uno | [scanner-light](scanner-light) |
 
 ## How to use
 
